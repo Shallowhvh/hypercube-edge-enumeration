@@ -15,7 +15,7 @@ Let $E_n$ be the edge set of the $n$-cube, and put $m=|E_n|=n2^{n-1}$. Write $G_
 Livingstone and Wagner show that for a permutation group on an $m$-element set, the number of orbits on $r$-subsets is at least the number on $(r-1)$-subsets for $2\le r$ and $2r\le m$. Apply their theorem with $r=k+1$ to the image of $G_n$ acting on $E_n$. The boundary $k=0$ follows because the edge action is transitive and the empty set is unique. Complementing the red set commutes with every cube isometry and gives a bijection between the orbits at ranks $k$ and $m-k$. Thus
 
 ```math
-T(n,k)\le T(n,k+1)\quad(0\le k<m/2),
+T(n,k)\le T(n,k+1)\quad(0\le k\lt m/2),
 \qquad T(n,k)=T(n,m-k).
 ```
 
@@ -29,7 +29,7 @@ Let $V_k$ be the real inner-product space with the $k$-subsets of $E_n$ as an or
 \|U_k v\|^2=\|D_k v\|^2+(m-2k)\|v\|^2.
 ```
 
-This identity makes $U_k$ injective for $k<m/2$. The operator commutes with the group action, so the injection restricts to the invariant spaces. Each invariant space has a basis of orbit sums. Its dimension is therefore the required orbit count. This is the standard Boolean-lattice up/down proof developed by Stanley. Kantor gives the corresponding full-rank result for subset-inclusion matrices. [Stanley, Chapter 4](https://doi.org/10.1007/978-3-319-77173-1_4) · [Stanley, Chapter 5](https://doi.org/10.1007/978-3-319-77173-1_5) · [Kantor (1972)](https://doi.org/10.1007/BF01113923)
+This identity makes $U_k$ injective for $k\lt m/2$. The operator commutes with the group action, so the injection restricts to the invariant spaces. Each invariant space has a basis of orbit sums. Its dimension is therefore the required orbit count. This is the standard Boolean-lattice up/down proof developed by Stanley. Kantor gives the corresponding full-rank result for subset-inclusion matrices. [Stanley, Chapter 4](https://doi.org/10.1007/978-3-319-77173-1_4) · [Stanley, Chapter 5](https://doi.org/10.1007/978-3-319-77173-1_5) · [Kantor (1972)](https://doi.org/10.1007/BF01113923)
 
 ## 3. Exact enumeration
 

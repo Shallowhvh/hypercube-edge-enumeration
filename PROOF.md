@@ -10,7 +10,7 @@ Write $E$ for the edge set, and $\binom{E}{k}$ for the set of $k$-edge subsets. 
 
 Livingstone and Wagner, Theorem 1, prove that for a finite permutation group on an $m$-element set, the orbit count on $r$-subsets is at least the count on $(r-1)$-subsets whenever $2\le r$ and $2r\le m$. Apply the theorem to the permutation group induced by $G$ on $E$, with $r=k+1$. For $k=0$, the empty set is a single orbit and the edge action is transitive, so $T(n,0)=T(n,1)=1$. This proves the weak increase up to $\lfloor m/2\rfloor$. Stanley’s quotient-poset result also gives unimodality directly, since the elements of rank $k$ in the quotient Boolean lattice are the edge-subset orbits. [Livingstone and Wagner, Theorem 1](https://doi.org/10.1007/BF01112361) · [Stanley (1982), Corollary 9.5](https://doi.org/10.1016/0097-3165(82)90017-6)
 
-Complementation satisfies $g(E\setminus S)=E\setminus gS$ and is its own inverse. It therefore gives a bijection between the orbits at ranks $k$ and $m-k$. Hence $T(n,k)=T(n,m-k)$, and the weak increase reflects to a weak decrease on the other side. If $m$ is odd, the two central values are equal. In particular $T(n,k)\le T(n,k+1)$ at every integer $k<m/2$, including the central step when $m$ is odd.
+Complementation satisfies $g(E\setminus S)=E\setminus gS$ and is its own inverse. It therefore gives a bijection between the orbits at ranks $k$ and $m-k$. Hence $T(n,k)=T(n,m-k)$, and the weak increase reflects to a weak decrease on the other side. If $m$ is odd, the two central values are equal. In particular $T(n,k)\le T(n,k+1)$ at every integer $k\lt m/2$, including the central step when $m$ is odd.
 
 In coloring language, swapping red and blue pairs up the two sides of the row. To see why the counts grow toward the middle, encode an entire orbit by the sum of its red sets. The inclusion operator adds one red edge in all possible ways. Below the middle, the images of the orbit sums under the inclusion operator are linearly independent, as the next argument shows.
 
@@ -24,7 +24,7 @@ Let $V_k$ be the real vector space with the $k$-subsets of $E$ as an orthonormal
  D_{k+1}U_k-U_{k-1}D_k=(m-2k)I.
 ```
 
-Taking the inner product with $v\in V_k$ gives $\|U_k v\|^2=\|D_k v\|^2+(m-2k)\|v\|^2$. For $k<m/2$, this makes $U_k$ injective. Since $U_k$ commutes with every permutation of $E$, it restricts to an injection $V_k^G\to V_{k+1}^G$. The invariant vectors have constant coefficients on each orbit and the orbit sums form a basis. Comparing their dimensions proves the inequality.
+Taking the inner product with $v\in V_k$ gives $\|U_k v\|^2=\|D_k v\|^2+(m-2k)\|v\|^2$. For $k\lt m/2$, this makes $U_k$ injective. Since $U_k$ commutes with every permutation of $E$, it restricts to an injection $V_k^G\to V_{k+1}^G$. The invariant vectors have constant coefficients on each orbit and the orbit sums form a basis. Comparing their dimensions proves the inequality.
 
 ## Burnside by rank
 
@@ -55,7 +55,7 @@ An edge in direction $i$ is specified by its bits outside $i$. It can be fixed b
 Every edge-cycle length divides $L$. If $F(d)$ counts the edges fixed by $g^d$, then $F(d)=\sum_{\ell\mid d}\ell c_\ell(g)$ for $d\mid L$. In increasing divisor order, recover
 
 ```math
- c_d(g)=\frac{F(d)-\sum_{\ell\mid d,\,\ell<d}\ell c_\ell(g)}{d}.
+ c_d(g)=\frac{F(d)-\sum_{\ell\mid d,\,\ell\lt d}\ell c_\ell(g)}{d}.
 ```
 
 Averaging the resulting polynomials with weights $w$ gives the formula implemented in count.py. The signed-type and fixed-power method is established in Chen's work. [Chen (1993)](https://doi.org/10.1137/0406028)
