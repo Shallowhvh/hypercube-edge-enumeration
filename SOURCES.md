@@ -1,0 +1,21 @@
+# Sources and attribution
+
+## Mathematical references
+
+1. Donald Livingstone and Ascher Wagner, “Transitivity of finite permutation groups on unordered sets,” *Mathematische Zeitschrift* **90** (1965), 393–403. The orbit-count inequality is Theorem 1 on p. 393. [DOI](https://doi.org/10.1007/BF01112361)
+2. V. B. Mnukhin and I. J. Siemons, “On the Livingstone–Wagner Theorem,” *Electronic Journal of Combinatorics* **11** (2004), Research Paper 29. The opening section restates the subset-orbit theorem and the paper generalizes it. [DOI](https://doi.org/10.37236/1782)
+3. Richard P. Stanley, “Some aspects of groups acting on finite posets,” *Journal of Combinatorial Theory, Series A* **32** (1982), 132–161. Corollary 9.5 states that the sequence of subset-orbit counts is symmetric and unimodal. Stanley credits White’s earlier Corollary 7. [DOI](https://doi.org/10.1016/0097-3165(82)90017-6) · [Author-hosted copy](https://math.mit.edu/~rstan/pubs/pubfiles/50.pdf)
+4. Dennis E. White, “Monotonicity and unimodality of the pattern inventory,” *Advances in Mathematics* **38** (1980), 101–108. [DOI](https://doi.org/10.1016/0001-8708(80)90059-6)
+5. Richard P. Stanley, *Algebraic Combinatorics: Walks, Trees, Tableaux, and More*, 2nd ed., Springer, 2018. Chapter 4 develops the Boolean-lattice up/down identity and injectivity. Chapter 5 passes to invariant vectors and proves rank symmetry and unimodality for the quotient Boolean lattice. [Chapter 4 DOI](https://doi.org/10.1007/978-3-319-77173-1_4) · [Chapter 5 DOI](https://doi.org/10.1007/978-3-319-77173-1_5)
+6. William M. Kantor, “On incidence matrices of finite projective and affine spaces,” *Mathematische Zeitschrift* **124** (1972), 315–318. The opening page records the full row rank of the subset-inclusion matrix in the relevant range. [DOI](https://doi.org/10.1007/BF01113923) · [Author-hosted copy](https://pages.uoregon.edu/kantor/PAPERS/IncMatrices.pdf)
+7. William Y. C. Chen, “Induced cycle structures of the hyperoctahedral group,” *SIAM Journal on Discrete Mathematics* **6** (1993), 353–362. Chen develops the signed double-partition and fixed-power method for the hypercube edge action. [DOI](https://doi.org/10.1137/0406028) · [Archived manuscript](https://digital.library.unt.edu/ark:/67531/metadc1086162/)
+
+## OEIS and related computations
+
+The three OEIS records, their b-files, and available revision-history pages were inspected on December 1, 2026. The repository includes the two b-file snapshots and the excerpt of A333418 examples used for numerical verification. [Data licensing and attribution](DATA_LICENSE.md)
+
+- **A333418, contributed by Peter Kagey.** Revision 30 has 28 b-file terms and example entries in dimensions 5 and 6. Revision 18 adds the unimodality conjecture. [Entry](https://oeis.org/A333418) · [B-file](https://oeis.org/A333418/b333418.txt) · [History](https://oeis.org/history?seq=A333418) · [Revision 18](https://oeis.org/history/view?seq=A333418&v=18)
+- **A333444, contributed by Peter Kagey.** Its b-file records nine total edge-coloring counts. [Entry](https://oeis.org/A333444) · [B-file](https://oeis.org/A333444/b333444.txt) · [History](https://oeis.org/history?seq=A333444)
+- **A333333, contributed by Peter Kagey.** This entry imposes connectedness on the selected edges. The Code Golf implementation grows connected face sets and canonicalizes them under cube symmetries. [Entry](https://oeis.org/A333333) · [History](https://oeis.org/history?seq=A333333) · [Code Golf implementation](https://codegolf.stackexchange.com/questions/201054/counting-polyominoes-on-hyper-cubes)
+- **joriki, March 21, 2020.** Answer to Peter Kagey’s question on hypercube edge colorings. It gives a dimension-4 cycle-index calculation and Java code for total counts. [Answer](https://math.stackexchange.com/questions/3588391/number-of-2-colorings-of-edges-of-the-n-dimensional-cube#3589254) · [Java source](https://gist.github.com/joriki/d067e29c3ebf18070b56666f40ba2494)
+- **Marko Riedel, March 21, 2020, edited March 22.** Answer to the same question. It prints the full dimension-6 edge cycle index, the beginning of the dimension-10 index, and Maple code for cycle-index computation. [Answer and Maple source](https://math.stackexchange.com/questions/3588391/number-of-2-colorings-of-edges-of-the-n-dimensional-cube#3589610)

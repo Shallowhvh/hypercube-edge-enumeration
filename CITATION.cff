@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this release for the software and data, or use the preferred citation for the accompanying paper."
+type: software
+title: "Operation Hypercube"
+authors:
+  - family-names: Shallowhvh
+version: 1.0.0
+date-released: 2026-12-01
+repository-code: https://github.com/Shallowhvh/hypercube-edge-enumeration
+url: https://github.com/Shallowhvh/hypercube-edge-enumeration/releases/tag/v1.0.0
+abstract: "Exact enumeration of hypercube edge colorings through dimension 10, with an application of the Livingstone–Wagner theorem to the unimodality conjecture in OEIS A333418. Original software and documentation are MIT-licensed. The companion data are attributed and licensed separately under CC BY-SA 4.0."
+license: MIT
+keywords:
+  - enumerative combinatorics
+  - hypercube
+  - unimodality
+  - OEIS A333418
+preferred-citation:
+  type: unpublished
+  title: "Unimodality and Exact Enumeration of Hypercube Edge Colorings: A Computational Extension of OEIS A333418"
+  authors:
+    - family-names: Shallowhvh
+  year: 2026
+  url: https://github.com/Shallowhvh/hypercube-edge-enumeration/blob/v1.0.0/PAPER.md
