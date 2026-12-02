@@ -48,9 +48,11 @@ PY
 ## Indexing and prior work
 
 Each line gives a one-based index and coefficient. The rows are ordered by increasing dimension and then by increasing number $k$ of red edges. The index of $T(n,k)$ is
-$$
+
+```math
 1+k+\sum_{j=1}^{n-1}(j2^{j-1}+1)=n+k+1+(n-2)2^{n-1}.
-$$
+```
+
 For example, index 28 is $T(4,7)$ and index 29 is $T(4,8)$. The [findings and scope](DISCOVERY.md) compare the extended data with the published record.
 
 ## Citation and reuse

@@ -13,36 +13,44 @@ Let $E_n$ be the edge set of the $n$-cube, and put $m=|E_n|=n2^{n-1}$. Write $G_
 ## 2. Unimodality
 
 Livingstone and Wagner show that for a permutation group on an $m$-element set, the number of orbits on $r$-subsets is at least the number on $(r-1)$-subsets for $2\le r$ and $2r\le m$. Apply their theorem with $r=k+1$ to the image of $G_n$ acting on $E_n$. The boundary $k=0$ follows because the edge action is transitive and the empty set is unique. Complementing the red set commutes with every cube isometry and gives a bijection between the orbits at ranks $k$ and $m-k$. Thus
-$$
+
+```math
 T(n,k)\le T(n,k+1)\quad(0\le k<m/2),
 \qquad T(n,k)=T(n,m-k).
-$$
+```
+
 When $m$ is odd, the inequality between the two central ranks is equality by complementation. Stanley’s quotient-poset result also applies directly to the Boolean lattice of edge subsets. [Livingstone–Wagner, Theorem 1](https://doi.org/10.1007/BF01112361) · [Stanley (1982), Corollary 9.5](https://doi.org/10.1016/0097-3165(82)90017-6)
 
 ### Inclusion-operator proof
 
-Let $V_k$ be the real inner-product space with the $k$-subsets of $E_n$ as an orthonormal basis. Let $U_k$ send a basis subset to the sum of its one-element extensions and let $D_k$ send it to the sum of its one-element deletions. At the boundary use the zero operator when the target rank is outside $0,\ldots,m$. Then $U_k^*=D_{k+1}$. In $D_{k+1}U_k-U_{k-1}D_k$, the terms that exchange one member with one nonmember cancel and the diagonal coefficient is $m-2k$. Consequently,
-$$
+Let $V_k$ be the real inner-product space with the $k$-subsets of $E_n$ as an orthonormal basis. Let $U_k$ send a basis subset to the sum of its one-element extensions and let $D_k$ send it to the sum of its one-element deletions. At the boundary use the zero operator when the target rank is outside $0,\ldots,m$. Then $U_k^{\ast}=D_{k+1}$. In $D_{k+1}U_k-U_{k-1}D_k$, the terms that exchange one member with one nonmember cancel and the diagonal coefficient is $m-2k$. Consequently,
+
+```math
 \|U_k v\|^2=\|D_k v\|^2+(m-2k)\|v\|^2.
-$$
+```
+
 This identity makes $U_k$ injective for $k<m/2$. The operator commutes with the group action, so the injection restricts to the invariant spaces. Each invariant space has a basis of orbit sums. Its dimension is therefore the required orbit count. This is the standard Boolean-lattice up/down proof developed by Stanley. Kantor gives the corresponding full-rank result for subset-inclusion matrices. [Stanley, Chapter 4](https://doi.org/10.1007/978-3-319-77173-1_4) · [Stanley, Chapter 5](https://doi.org/10.1007/978-3-319-77173-1_5) · [Kantor (1972)](https://doi.org/10.1007/BF01113923)
 
 ## 3. Exact enumeration
 
-A red set fixed by $g\in G_n$ is a union of full cycles of the induced edge permutation. If $c_\ell(g)$ is the number of its length-$\ell$ cycles, each such cycle contributes a factor $1+x^\ell$, according to whether it is blue or red. Burnside’s lemma at each rank yields
-$$
+A red set fixed by $g\in G_n$ is a union of full cycles of the induced edge permutation. If $c_\ell(g)$ is the number of its cycles of length $\ell$, each such cycle contributes a factor $1+x^\ell$, according to whether it is blue or red. Burnside’s lemma at each rank yields
+
+```math
 \sum_{k=0}^{m}T(n,k)x^k
 =\frac{1}{2^n n!}\sum_{g\in G_n}\prod_{\ell\ge1}(1+x^\ell)^{c_\ell(g)}.
-$$
+```
+
 At $x=1$ this is the unrestricted total in A333444. [OEIS A333444](https://oeis.org/A333444)
 
 Following Chen, we group signed permutations by their positive and negative coordinate cycles. A type with $b_{\ell,\epsilon}$ cycles of length $\ell$ and flip parity $\epsilon$ has multiplicity
-$$
-\frac{2^n n!}{\prod_{\ell,\epsilon}(2\ell)^{b_{\ell,\epsilon}}b_{\ell,\epsilon}!}.
-$$
-Indeed, count ordinary coordinate permutations by their cycle lengths, choose which equal-length cycles have each parity, and observe that a length-$\ell$ block has $2^{\ell-1}$ flip vectors of either prescribed parity. Flips within a block with the same parity differ by a conjugation by a bit translation. [Chen (1993)](https://doi.org/10.1137/0406028)
 
-For a power $g^d$, a length-$\ell$ coordinate cycle splits into $h=\gcd(\ell,d)$ cycles, each with parity $\epsilon d/h$ modulo two. A fixed edge must point along a singleton coordinate cycle of that power. Every other coordinate cycle must have even parity. If the power has $q$ coordinate cycles, there are $2^{q-1}$ fixed edges per permissible direction, since the bits along each of the other cycles are determined by one free bit. Writing $F(d)$ for the total fixed edges, we recover the edge-cycle lengths from $F(d)=\sum_{\ell\mid d}\ell c_\ell(g)$ by solving in increasing divisor order. The resulting grouped polynomials are accumulated with exact integer coefficients. [Detailed derivation](PROOF.md)
+```math
+\frac{2^n n!}{\prod_{\ell,\epsilon}(2\ell)^{b_{\ell,\epsilon}}b_{\ell,\epsilon}!}.
+```
+
+Indeed, count ordinary coordinate permutations by their cycle lengths, choose which equal-length cycles have each parity, and observe that a block of length $\ell$ has $2^{\ell-1}$ flip vectors of either prescribed parity. Flips within a block with the same parity differ by a conjugation by a bit translation. [Chen (1993)](https://doi.org/10.1137/0406028)
+
+For a power $g^d$, a coordinate cycle of length $\ell$ splits into $h=\gcd(\ell,d)$ cycles, each with parity $\epsilon d/h$ modulo two. A fixed edge must point along a singleton coordinate cycle of that power. Every other coordinate cycle must have even parity. If the power has $q$ coordinate cycles, there are $2^{q-1}$ fixed edges per permissible direction, since the bits along each of the other cycles are determined by one free bit. Writing $F(d)$ for the total fixed edges, we recover the edge-cycle lengths from $F(d)=\sum_{\ell\mid d}\ell c_\ell(g)$ by solving in increasing divisor order. The resulting grouped polynomials are accumulated with exact integer coefficients. [Detailed derivation](PROOF.md)
 
 ## 4. Data and verification
 
